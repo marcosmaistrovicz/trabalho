@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Mochila Inteligente</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .slide {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cabecalho {
+            background-color: #4a148c;
+            color: white;
+            display: flex;
+            align-items: center;
+            padding: 0 40px;
+            height: 80px;
+        }
+
+        .logo-img {
+            width: 100px;
+            height: 100px;
+            margin-right: 20px;
+            object-fit: contain;
+        }
+
+        .cabecalho h1 {
+            margin: 0;
+            font-family: "Georgia", serif;
+            font-size: 35px;
+            font-weight: normal;
+        }
+
+        .conteudo {
+            display: flex;
+            flex: 1;
+        }
+
+        .lado-esquerdo {
+            background-color: #8a2be2;
+            color: white;
+            width: 35%;
+            padding: 80px 50px;
+            font-size: 28px;
+        }
+
+        .lado-esquerdo p {
+            margin-bottom: 45px;
+            line-height: 1.6;
+        }
+
+        .lado-direito {
+            background-color: #dcdcdc;
+            width: 65%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .imagens-mochilas {
+            display: flex;
+            gap: 40px;
+        }
+
+        .imagens-mochilas img {
+            width: 320px;
+            height: auto;
+        }
+
+        .frase-final {
+            font-size: 20px;
+            color: #333;
+            position: absolute;
+            bottom: 40px;
+            right: 60px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="slide">
+        
+        <div class="cabecalho">
+            <img src="logo.png" alt="Logo" class="logo-img">
+            <h1>Mochila inteligente</h1>
+        </div>
+
+        <div class="conteudo">
+            
+            <div class="lado-esquerdo">
+                <p><strong>Carregamento Solar:</strong> Carregue seus dispositivos usando energia limpa.</p>
+                <p><strong>Design Prático:</strong> Compartimentos para laptop, celular e mais, com alças confortáveis.</p>
+                <p><strong>Sustentável e Durável:</strong> Resistente e feita com materiais de qualidade</p>
+            </div>
+
+            <div class="lado-direito">
+                <div class="imagens-mochilas">
+                    <img src="mochilaazul.jfif" alt="Mochila Verde">
+                    <img src="mochilapreta.jfif" alt="Mochila Preta">
+                </div>
+                <p class="frase-final">"Carregue seus sonhos com o poder do sol "</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
